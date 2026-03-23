@@ -43,7 +43,7 @@
     "@vitest/coverage-v8": "^4.0.18",
     "aws-cdk-lib": "^2.238.0",
     "cdk-nag": "^2.37.55",
-    "constructs": "^10.4.5",
+    "constructs": "^10.6.0",
     "typescript": "^5.9.3",
     "vitest": "^4.0.18"
   },
